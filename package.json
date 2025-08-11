@@ -1,0 +1,22 @@
+{
+  "name": "logseq-weekly-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "dependencies": {
+    "@logseq/libs": "latest",
+    "dayjs": "^1.11.13"
+  },
+  "scripts": {
+    "dev": "parcel ./index.html",
+    "build": "parcel build --public-url . --no-source-maps index.html"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "parcel": "^2.15.4",
+    "typescript": "^4.9.0"
+  },
+  "logseq": {
+    "id": "_pmtd30ki8",
+    "main": "dist/index.html"
+  }
+}
