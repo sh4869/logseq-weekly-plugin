@@ -17,6 +17,7 @@
   },
   "logseq": {
     "id": "_pmtd30ki8",
-    "main": "dist/index.html"
+    "main": "dist/index.html",
+    "icon": "logo.svg"
   }
 }

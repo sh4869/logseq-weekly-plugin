@@ -31,9 +31,14 @@ const addWeek = async () => {
 };
 
 const createWeekPage = async (wid: string, day: dayjs.Dayjs) => {
+  const targetDays = getWeeks(day);
   const wpage = await logseq.Editor.getPage(wid);
   if (!wpage) {
     await logseq.Editor.createPage(wid, {});
+    await logseq.Editor.appendBlockInPage(
+      wid,
+      `${targetDays[0].format("MM/DD")} - ${targetDays[6].format("MM/DD")}`
+    );
   }
 
   const blocks = await logseq.Editor.getPageBlocksTree(wid);
@@ -43,9 +48,7 @@ const createWeekPage = async (wid: string, day: dayjs.Dayjs) => {
   if (!exists) {
     const b = await logseq.Editor.appendBlockInPage(wid, "w-page");
     if (!b) return;
-    const days = getWeeks(day)
-      .map((v) => v.format("#YYYY/MM/DD"))
-      .join(" ");
+    const days = targetDays.map((v) => v.format("#YYYY/MM/DD")).join(" ");
     await logseq.Editor.insertBlock(b.uuid, days, {
       sibling: false,
       before: false,

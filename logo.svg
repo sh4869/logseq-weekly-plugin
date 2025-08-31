@@ -1,0 +1,46 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#4A90E2" stroke="#2C5AA0" stroke-width="2"/>
+  
+  <!-- Document background -->
+  <rect x="16" y="14" width="32" height="36" rx="2" fill="white" stroke="#E1E8ED" stroke-width="1"/>
+  
+  <!-- Calendar grid lines -->
+  <line x1="20" y1="22" x2="44" y2="22" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="20" y1="26" x2="44" y2="26" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="20" y1="30" x2="44" y2="30" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="20" y1="34" x2="44" y2="34" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="20" y1="38" x2="44" y2="38" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="20" y1="42" x2="44" y2="42" stroke="#CBD2D9" stroke-width="0.5"/>
+  
+  <!-- Vertical lines for calendar grid -->
+  <line x1="26" y1="18" x2="26" y2="46" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="32" y1="18" x2="32" y2="46" stroke="#CBD2D9" stroke-width="0.5"/>
+  <line x1="38" y1="18" x2="38" y2="46" stroke="#CBD2D9" stroke-width="0.5"/>
+  
+  <!-- Header bar -->
+  <rect x="16" y="14" width="32" height="6" rx="2" fill="#4A90E2"/>
+  
+  <!-- Days of week dots -->
+  <circle cx="23" cy="17" r="1" fill="white"/>
+  <circle cx="29" cy="17" r="1" fill="white"/>
+  <circle cx="35" cy="17" r="1" fill="white"/>
+  <circle cx="41" cy="17" r="1" fill="white"/>
+  
+  <!-- Weekly highlight -->
+  <rect x="20" y="28" width="24" height="6" rx="1" fill="#FFE066" opacity="0.7"/>
+  
+  <!-- Text elements representing report content -->
+  <rect x="21" y="24" width="8" height="1" rx="0.5" fill="#4A90E2"/>
+  <rect x="21" y="36" width="12" height="1" rx="0.5" fill="#7B68EE"/>
+  <rect x="21" y="40" width="10" height="1" rx="0.5" fill="#50C878"/>
+  
+  <!-- Small chart icon in corner -->
+  <g transform="translate(38, 36)">
+    <rect width="8" height="8" fill="none" stroke="#CBD2D9" stroke-width="0.5"/>
+    <polyline points="1,6 3,4 5,5 7,2" fill="none" stroke="#4A90E2" stroke-width="0.8"/>
+    <circle cx="3" cy="4" r="0.5" fill="#4A90E2"/>
+    <circle cx="5" cy="5" r="0.5" fill="#4A90E2"/>
+    <circle cx="7" cy="2" r="0.5" fill="#4A90E2"/>
+  </g>
+</svg>
